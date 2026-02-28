@@ -1,0 +1,97 @@
+*{
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-size: 1rem;
+}
+body{
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+}
+
+.english{
+  margin: 0.7rem;
+  font-size: 14px;
+}
+.top{
+  /* background-color: rgb(255, 133, 133); */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.img{
+  margin-top: 1.5rem;
+  height: 4rem;
+  width: 4rem;
+}
+.upper{
+  /* background-color: rgb(34, 64, 54); */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 2rem 1rem;
+  /* gap: 1rem; */
+}
+.username, .password{
+  width: 88vw;
+  height: 2.5rem;
+  padding: 1rem;
+  font-size: 13px;
+  border-radius: 15px;
+  margin-bottom: 1rem;
+  border: none;
+  border: 1px solid rgb(85, 85, 85);
+}
+
+.submit{
+  width: 88vw;
+  height: 2rem;
+  font-size: 13px;
+  border-radius: 20px;
+  background-color: rgb(0, 42, 255);
+  color: white;
+  font-weight: 600;
+  border: none;
+}
+
+.forgot{
+  font-size: 16px;
+  margin-top: 1rem;
+  
+}
+
+.middle{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 5.5rem;
+}
+
+.create_new{
+  width: 88vw;
+  height: 2.5rem;
+  /* padding: 1rem; */
+  font-size: 13px;
+  border-radius: 20px;
+  border: 1px solid blue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: blue;
+}
+.meta{
+  height: 23px;
+}
+
+.meta_bar{
+  display: flex;
+  flex-direction: row;
+  margin-top: 0.8rem;
+
+}
